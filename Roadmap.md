@@ -1,0 +1,11 @@
+- Week 1 (1-7)
+  - ✅ Set up tools
+  - ✅ Decide on a game idea
+  - Create floor and movement and add projectiles
+- Week 2 (8-14)
+- Week 3 (15-21)
+- Week 4 (22-28)
+  - Ensure game is polished
+  - Make a YT short advertising the game.
+- Week 5 (29-31)
+  - Have the game submitted
